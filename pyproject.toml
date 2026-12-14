@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "late-gate"
+version = "0.1.0"
+description = "Layer-asymmetric attention gating for local safety editing"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["torch>=2.1"]
+
+[project.urls]
+Homepage = "https://01yan.github.io/Late-Gate/"
+Repository = "https://github.com/01Yan/See-But-Dont-Say"
+
+[tool.setuptools.packages.find]
+where = ["src"]
